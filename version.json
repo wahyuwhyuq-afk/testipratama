@@ -1,6 +1,6 @@
 {
-  "maintenance": false,
+  "maintenance": true,
   "maintenanceMessage": "Server sedang dalam perbaikan. Mohon tunggu beberapa saat.",
-  "maintenanceEta": "20 menit",
+  "maintenanceEta": "SIANG JAM 12:00",
   "contactUrl": "https://whatsapp.com/channel/0029Vb96NUnIN9imQ3nkp015"
 }
