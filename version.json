@@ -1,6 +1,6 @@
 {
   "minVersion": "1.0.3",
   "force": true,
-  "updateUrl": "https://whatsapp.com/channel/0029Vb96NUnIN9imQ3nkp015",
+  "UPDATE_URL": "https://whatsapp.com/channel/0029Vb96NUnIN9imQ3nkp015",
   "message": "Versi lama tidak didukung lagi. Silakan update ke versi terbaru."
 }
